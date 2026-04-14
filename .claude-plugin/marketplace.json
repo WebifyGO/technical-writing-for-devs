@@ -1,0 +1,30 @@
+{
+  "name": "technical-writing-for-devs",
+  "id": "technical-writing-for-devs",
+  "owner": {
+    "name": "WebifyGO"
+  },
+  "metadata": {
+    "description": "Behavioral guidelines to reduce common LLM writing mistakes for developer audiences",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "technical-writing-for-devs",
+      "source": "./",
+      "description": "Behavioral guidelines for developer-audience writing: Lead With the Point, Kill Hedges and Filler, Write to the Reader, Replace Adjectives With Evidence, Write for Comprehension Not Coverage",
+      "version": "1.0.0",
+      "author": {
+        "name": "WebifyGO"
+      },
+      "keywords": [
+        "writing",
+        "documentation",
+        "guidelines",
+        "developer",
+        "technical-writing"
+      ],
+      "category": "workflow"
+    }
+  ]
+}
